@@ -34,7 +34,7 @@ Navigate through the Wiki for detailed usage:
 - [🔑 Setup & Authentication](./Setup-&-Authentication)
 - [📦 Listings API](./Listings-API)
 - [📄 Orders API](./Orders-API)
-- [📈 Historical Orders](./Historical-Orders)
+- [📈 Historical Orders](./Historical-Orders-API)
 - [🔍 Single Record Fetching](./Single-Order-or-Listing)
 - [❓ FAQs & Common Issues](./FAQ)
 

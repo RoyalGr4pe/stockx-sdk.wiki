@@ -67,7 +67,7 @@ from stockx.connection import setup
 from stockx.orders import get_order_by_id
 from stockx.listings import get_single_listing
 
-setup(api_key="your-api-key", jwt="your-jwt")
+setup({"api_key": "YOUR_API_KEY", "jwt": "YOUR_JWT_TOKEN"})
 
 async def main():
     listing = await get_single_listing("listing-id")

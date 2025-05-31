@@ -64,7 +64,7 @@ Then initialize your connection:
 ```python
 from stockx.connection import setup
 
-setup(api_key="your-api-key", jwt="your-jwt-token")
+setup({"api_key": "YOUR_API_KEY", "jwt": "YOUR_JWT_TOKEN"})
 ```
 
 You're ready to start making async calls to the StockX API.

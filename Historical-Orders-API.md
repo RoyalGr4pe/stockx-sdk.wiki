@@ -11,7 +11,7 @@ Before using this API, make sure you've set up the SDK with your API credentials
 ```python
 from stockx.connection import setup
 
-setup(api_key="your-api-key", jwt="your-jwt-token")
+setup({"api_key": "YOUR_API_KEY", "jwt": "YOUR_JWT_TOKEN"})
 ```
 
 ---

@@ -13,7 +13,7 @@ Use the `setup()` function from the `stockx.connection` module:
 ```python
 from stockx.connection import setup
 
-setup(api_key="your-api-key", jwt="your-jwt-token")
+setup({"api_key": "YOUR_API_KEY", "jwt": "YOUR_JWT_TOKEN"})
 ```
 
 Make sure your `api_key` and `jwt` are valid and not expired.

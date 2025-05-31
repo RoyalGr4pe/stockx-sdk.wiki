@@ -24,10 +24,7 @@ Before making any requests, you need to initialize the SDK with your **API Key**
 from stockx.connection import setup
 
 # Replace with your actual API Key and JWT Token
-setup(
-    api_key="your-stockx-api-key",
-    jwt="your-jwt-token"
-)
+setup({"api_key": "YOUR_API_KEY", "jwt": "YOUR_JWT_TOKEN"})
 ```
 
 This sets the required headers for all future API calls:
